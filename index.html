@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Petshop Elegance | Cuidados Premium para Seu Pet</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="https://img.icons8.com/color/96/000000/dog-heart.png">
+</head>
+<body>
+    <!-- Header e Navegação -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-paw"></i>
+                <h1>Petshop<span>Elegance</span></h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#produtos">Produtos</a></li>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#avaliacoes">Avaliações</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+            <div class="header-right">
+                <div class="carrinho-icon" id="carrinhoIcon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="carrinho-count" id="carrinhoCount">0</span>
+                </div>
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Carrinho de Compras -->
+    <div class="carrinho-overlay" id="carrinhoOverlay">
+        <div class="carrinho-container">
+            <div class="carrinho-header">
+                <h2><i class="fas fa-shopping-cart"></i> Seu Carrinho</h2>
+                <button class="fechar-carrinho" id="fecharCarrinho">&times;</button>
+            </div>
+            <div class="carrinho-items" id="carrinhoItems">
+                <!-- Itens do carrinho serão inseridos aqui via JavaScript -->
+                <p class="carrinho-vazio" id="carrinhoVazio">Seu carrinho está vazio</p>
+            </div>
+            <div class="carrinho-resumo" id="carrinhoResumo">
+                <div class="resumo-linha">
+                    <span>Subtotal:</span>
+                    <span id="subtotal">R$ 0,00</span>
+                </div>
+                <div class="resumo-linha">
+                    <span>Frete:</span>
+                    <span id="frete">R$ 0,00</span>
+                </div>
+                <div class="resumo-linha total">
+                    <span>Total:</span>
+                    <span id="total">R$ 0,00</span>
+                </div>
+                <button class="btn-finalizar" id="finalizarCompra">Finalizar Compra</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Seção Hero -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Cuidados Premium para seu Melhor Amigo</h2>
+                <p>Produtos de alta qualidade, serviços especializados e muito amor para seu pet.</p>
+                <a href="#produtos" class="btn-hero">Ver Produtos</a>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1596273315327-1f64d7b2b2a0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Cachorro feliz">
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Produtos -->
+    <section class="produtos" id="produtos">
+        <div class="container">
+            <h2 class="section-title">Nossos Produtos</h2>
+            <p class="section-subtitle">Selecionados com carinho para a saúde e bem-estar do seu pet</p>
+            
+            <div class="filtros">
+                <button class="filtro-btn active" data-categoria="todos">Todos</button>
+                <button class="filtro-btn" data-categoria="racao">Rações</button>
+                <button class="filtro-btn" data-categoria="brinquedo">Brinquedos</button>
+                <button class="filtro-btn" data-categoria="higiene">Higiene</button>
+                <button class="filtro-btn" data-categoria="acessorio">Acessórios</button>
+            </div>
+            
+            <div class="produtos-grid" id="produtosGrid">
+                <!-- Produtos serão inseridos aqui via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Serviços -->
+    <section class="servicos" id="servicos">
+        <div class="container">
+            <h2 class="section-title">Nossos Serviços</h2>
+            <p class="section-subtitle">Cuidados especializados para todas as necessidades do seu pet</p>
+            
+            <div class="servicos-grid">
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <i class="fas fa-cut"></i>
+                    </div>
+                    <h3>Banho & Tosa</h3>
+                    <p>Serviço completo com produtos hipoalergênicos e tosa especializada.</p>
+                </div>
+                
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <i class="fas fa-stethoscope"></i>
+                    </div>
+                    <h3>Veterinário</h3>
+                    <p>Consulta com veterinários especializados e exames laboratoriais.</p>
+                </div>
+                
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Hotel</h3>
+                    <p>Hotelagem com acomodações confortáveis e monitoramento 24h.</p>
+                </div>
+                
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <i class="fas fa-dog"></i>
+                    </div>
+                    <h3>Adestramento</h3>
+                    <p>Treinamento comportamental com métodos positivos e especialistas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Sobre -->
+    <section class="sobre" id="sobre">
+        <div class="container">
+            <div class="sobre-content">
+                <h2 class="section-title">Sobre a Petshop Elegance</h2>
+                <p>Há mais de 15 anos no mercado, a Petshop Elegance se dedica a oferecer os melhores produtos e serviços para animais de estimação. Nossa missão é proporcionar saúde, bem-estar e felicidade para pets e seus tutores.</p>
+                <p>Contamos com uma equipe de profissionais especializados, produtos de alta qualidade e um ambiente acolhedor para atender todas as necessidades do seu melhor amigo.</p>
+                <a href="#contato" class="btn-sobre">Entre em Contato</a>
+            </div>
+            <div class="sobre-video">
+                <div class="video-container">
+                    <iframe src="https://youtube.com/shorts/dDTNWZdGw-c?si=7C2F4plE1aURla3T" title="Petshop Elegance - Nossa História" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Avaliações -->
+    <section class="avaliacoes" id="avaliacoes">
+        <div class="container">
+            <h2 class="section-title">Avaliações dos Clientes</h2>
+            <p class="section-subtitle">O que nossos clientes dizem sobre a Petshop Elegance</p>
+            
+            <div class="avaliacoes-slider">
+                <div class="avaliacao-card">
+                    <div class="avaliacao-header">
+                        <img src="https://randomuser.me/api/portraits/women/32.jpg" alt="Cliente">
+                        <div class="avaliacao-info">
+                            <h4>Maria Silva</h4>
+                            <div class="estrelas">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>"Compro aqui há anos e sempre fico impressionada com a qualidade dos produtos e atendimento. Meu golden retriever adora a ração premium!"</p>
+                </div>
+                
+                <div class="avaliacao-card">
+                    <div class="avaliacao-header">
+                        <img src="https://randomuser.me/api/portraits/men/54.jpg" alt="Cliente">
+                        <div class="avaliacao-info">
+                            <h4>Carlos Santos</h4>
+                            <div class="estrelas">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>"O serviço de hotelagem é excelente! Deixo meu gato sempre que viajo e sei que ele está em boas mãos. Profissionais muito atenciosos."</p>
+                </div>
+                
+                <div class="avaliacao-card">
+                    <div class="avaliacao-header">
+                        <img src="https://randomuser.me/api/portraits/women/67.jpg" alt="Cliente">
+                        <div class="avaliacao-info">
+                            <h4>Ana Oliveira</h4>
+                            <div class="estrelas">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>"Comprei a coleira antipulgas e resolveu completamente o problema do meu cachorro. Produto de qualidade e entrega rápida!"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Contato -->
+    <section class="contato" id="contato">
+        <div class="container">
+            <div class="contato-info">
+                <h2 class="section-title">Entre em Contato</h2>
+                <p>Estamos sempre prontos para atender você e seu pet da melhor maneira possível.</p>
+                
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h4>Endereço</h4>
+                        <p>Av. Paulista, 1000 - São Paulo, SP</p>
+                    </div>
+                </div>
+                
+                <div class="info-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <h4>Telefone</h4>
+                        <p>(11) 3456-7890</p>
+                    </div>
+                </div>
+                
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h4>E-mail</h4>
+                        <p>contato@petshopelegance.com.br</p>
+                    </div>
+                </div>
+                
+                <div class="info-item">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <h4>Horário de Funcionamento</h4>
+                        <p>Segunda a Sábado: 8h às 20h</p>
+                        <p>Domingos e Feriados: 9h às 18h</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="contato-form">
+                <h3>Envie sua Mensagem</h3>
+                <form id="formContato">
+                    <div class="form-group">
+                        <input type="text" placeholder="Seu Nome" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Seu E-mail" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" placeholder="Seu Telefone">
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Sua Mensagem" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-form">Enviar Mensagem</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <div class="logo">
+                        <i class="fas fa-paw"></i>
+                        <h3>Petshop<span>Elegance</span></h3>
+                    </div>
+                    <p>Cuidados premium para seu pet com produtos de alta qualidade e serviços especializados.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#produtos">Produtos</a></li>
+                        <li><a href="#servicos">Serviços</a></li>
+                        <li><a href="#sobre">Sobre</a></li>
+                        <li><a href="#avaliacoes">Avaliações</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Produtos</h4>
+                    <ul>
+                        <li><a href="#produtos" data-categoria="racao">Rações</a></li>
+                        <li><a href="#produtos" data-categoria="brinquedo">Brinquedos</a></li>
+                        <li><a href="#produtos" data-categoria="higiene">Higiene</a></li>
+                        <li><a href="#produtos" data-categoria="acessorio">Acessórios</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Newsletter</h4>
+                    <p>Inscreva-se para receber ofertas e novidades.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Seu e-mail" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 Petshop Elegance. Todos os direitos reservados.</p>
+                <p>Desenvolvido com <i class="fas fa-heart"></i> para amantes de pets</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal de Produto -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal-container">
+            <button class="fechar-modal" id="fecharModal">&times;</button>
+            <div class="modal-content" id="modalContent">
+                <!-- Conteúdo do modal será inserido aqui via JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Notificação -->
+    <div class="notificacao" id="notificacao"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
